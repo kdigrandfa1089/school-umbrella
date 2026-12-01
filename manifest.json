@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "학교 우산 대여 프로그램",
+  "short_name": "우산 대여",
+  "description": "학번으로 우산을 대여하고 반납 내역을 관리하는 학교용 앱",
+  "lang": "ko-KR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffefe",
+  "theme_color": "#fce5ef",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
